@@ -1,0 +1,109 @@
+2025-11-13 13:54:23,143 - INFO - no pause occurred,wait 5s
+2025-11-13 13:55:23,214 - INFO - no pause occurred,wait 5s
+2025-11-13 13:55:58,733 - INFO - end occurred,exit...
+2025-11-13 13:58:05,191 - INFO - end occurred,next...
+2025-11-13 13:58:16,071 - INFO - end occurred,next...
+2025-11-13 13:58:16,185 - INFO - click button at (406, 536),position:(True, (347, 517), (42, 168), (38, 119, 3))
+2025-11-13 13:59:23,725 - INFO - no pause occurred,wait 5s
+2025-11-13 14:01:19,328 - INFO - no pause occurred,wait 5s
+2025-11-13 14:02:53,119 - INFO - click button at (507, 558),position:(True, (448, 539), (42, 190), (38, 119, 3))
+2025-11-13 14:03:08,105 - INFO - click button at (350, 558),position:(True, (291, 539), (42, 190), (38, 119, 3))
+2025-11-13 14:04:12,236 - INFO - no pause occurred,wait 5s
+2025-11-13 14:05:18,621 - INFO - no pause occurred,wait 5s
+2025-11-13 14:06:24,816 - INFO - no pause occurred,wait 5s
+2025-11-13 14:07:01,720 - WARNING - pytesseract未安装，OCR功能不可用。请运行: pip install pytesseract
+2025-11-13 14:07:09,947 - WARNING - pytesseract未安装，OCR功能不可用。请运行: pip install pytesseract
+2025-11-13 14:07:31,650 - INFO - no pause occurred,wait 5s
+2025-11-13 14:08:36,605 - INFO - no pause occurred,wait 5s
+2025-11-13 14:09:41,389 - INFO - no pause occurred,wait 5s
+2025-11-13 14:09:46,551 - INFO - pause occurred,continue...
+2025-11-13 14:09:46,650 - INFO - click button at (351, 534),position:(True, (286, 508), (36, 180), (53, 130, 3))
+2025-11-13 14:10:56,523 - INFO - no pause occurred,wait 5s
+2025-11-13 14:12:03,222 - INFO - no pause occurred,wait 5s
+2025-11-13 14:13:09,549 - INFO - no pause occurred,wait 5s
+2025-11-13 14:14:57,394 - INFO - pause occurred,continue...
+2025-11-13 14:14:57,512 - INFO - click button at (516, 527),position:(True, (451, 501), (36, 180), (53, 130, 3))
+2025-11-13 14:15:23,279 - INFO - no pause occurred,wait 5s
+2025-11-13 14:16:28,501 - INFO - no pause occurred,wait 5s
+2025-11-13 14:17:33,748 - INFO - no pause occurred,wait 5s
+2025-11-13 14:18:39,012 - INFO - no pause occurred,wait 5s
+2025-11-13 14:19:44,200 - INFO - no pause occurred,wait 5s
+2025-11-13 14:20:49,085 - INFO - no pause occurred,wait 5s
+2025-11-13 14:21:53,768 - INFO - no pause occurred,wait 5s
+2025-11-13 14:22:58,466 - INFO - no pause occurred,wait 5s
+2025-11-13 14:24:03,244 - INFO - no pause occurred,wait 5s
+2025-11-13 14:25:08,024 - INFO - no pause occurred,wait 5s
+2025-11-13 14:26:12,759 - INFO - no pause occurred,wait 5s
+2025-11-13 14:27:17,423 - INFO - no pause occurred,wait 5s
+2025-11-13 14:28:22,102 - INFO - no pause occurred,wait 5s
+2025-11-13 14:29:26,741 - INFO - no pause occurred,wait 5s
+2025-11-13 14:30:31,404 - INFO - no pause occurred,wait 5s
+2025-11-13 14:31:36,009 - INFO - no pause occurred,wait 5s
+2025-11-13 14:32:40,751 - INFO - no pause occurred,wait 5s
+2025-11-13 14:33:45,399 - INFO - no pause occurred,wait 5s
+2025-11-13 14:34:50,070 - INFO - no pause occurred,wait 5s
+2025-11-13 14:35:54,652 - INFO - no pause occurred,wait 5s
+2025-11-13 14:36:59,300 - INFO - no pause occurred,wait 5s
+2025-11-13 14:38:03,876 - INFO - no pause occurred,wait 5s
+2025-11-13 14:39:08,518 - INFO - no pause occurred,wait 5s
+2025-11-13 14:40:13,299 - INFO - no pause occurred,wait 5s
+2025-11-13 14:41:17,925 - INFO - no pause occurred,wait 5s
+2025-11-13 14:42:22,615 - INFO - no pause occurred,wait 5s
+2025-11-13 14:43:27,229 - INFO - no pause occurred,wait 5s
+2025-11-13 14:44:31,818 - INFO - no pause occurred,wait 5s
+2025-11-13 14:45:36,407 - INFO - no pause occurred,wait 5s
+2025-11-13 14:46:41,208 - INFO - no pause occurred,wait 5s
+2025-11-13 14:47:45,758 - INFO - no pause occurred,wait 5s
+2025-11-13 14:48:50,389 - INFO - no pause occurred,wait 5s
+2025-11-13 14:49:55,008 - INFO - no pause occurred,wait 5s
+2025-11-13 14:50:59,183 - INFO - no pause occurred,wait 5s
+2025-11-13 14:52:03,246 - INFO - no pause occurred,wait 5s
+2025-11-13 14:53:07,446 - INFO - no pause occurred,wait 5s
+2025-11-13 14:54:11,659 - INFO - no pause occurred,wait 5s
+2025-11-13 14:55:15,741 - INFO - no pause occurred,wait 5s
+2025-11-13 14:56:19,827 - INFO - no pause occurred,wait 5s
+2025-11-13 14:57:23,871 - INFO - no pause occurred,wait 5s
+2025-11-13 14:58:27,971 - INFO - no pause occurred,wait 5s
+2025-11-13 14:59:31,938 - INFO - no pause occurred,wait 5s
+2025-11-13 15:00:35,896 - INFO - no pause occurred,wait 5s
+2025-11-13 15:01:39,783 - INFO - no pause occurred,wait 5s
+2025-11-13 15:02:43,851 - INFO - no pause occurred,wait 5s
+2025-11-13 15:03:47,958 - INFO - no pause occurred,wait 5s
+2025-11-13 15:04:52,035 - INFO - no pause occurred,wait 5s
+2025-11-13 15:05:56,070 - INFO - no pause occurred,wait 5s
+2025-11-13 15:07:00,537 - INFO - no pause occurred,wait 5s
+2025-11-13 15:08:05,641 - INFO - no pause occurred,wait 5s
+2025-11-13 15:09:10,360 - INFO - no pause occurred,wait 5s
+2025-11-13 15:10:15,203 - INFO - no pause occurred,wait 5s
+2025-11-13 15:11:19,756 - INFO - no pause occurred,wait 5s
+2025-11-13 15:11:46,513 - INFO - pause occurred,continue...
+2025-11-13 15:11:46,613 - INFO - click button at (508, 534),position:(True, (443, 508), (36, 180), (53, 130, 3))
+2025-11-13 15:12:34,001 - INFO - no pause occurred,wait 5s
+2025-11-13 15:13:39,312 - INFO - no pause occurred,wait 5s
+2025-11-13 15:14:44,314 - INFO - no pause occurred,wait 5s
+2025-11-13 15:15:49,406 - INFO - no pause occurred,wait 5s
+2025-11-13 15:16:48,630 - INFO - pause occurred,continue...
+2025-11-13 15:16:48,750 - INFO - click button at (508, 534),position:(True, (443, 508), (36, 180), (53, 130, 3))
+2025-11-13 15:17:03,626 - INFO - no pause occurred,wait 5s
+2025-11-13 15:18:08,777 - INFO - no pause occurred,wait 5s
+2025-11-13 15:19:13,686 - INFO - no pause occurred,wait 5s
+2025-11-13 15:20:02,026 - INFO - pause occurred,continue...
+2025-11-13 15:20:02,133 - INFO - click button at (508, 534),position:(True, (443, 508), (36, 180), (53, 130, 3))
+2025-11-13 15:20:27,815 - INFO - no pause occurred,wait 5s
+2025-11-13 15:21:32,825 - INFO - no pause occurred,wait 5s
+2025-11-13 15:21:54,155 - INFO - pause occurred,continue...
+2025-11-13 15:21:54,251 - INFO - click button at (508, 534),position:(True, (443, 508), (36, 180), (53, 130, 3))
+2025-11-13 15:22:46,876 - INFO - no pause occurred,wait 5s
+2025-11-13 15:23:52,095 - INFO - no pause occurred,wait 5s
+2025-11-13 15:24:57,026 - INFO - no pause occurred,wait 5s
+2025-11-13 15:25:07,703 - INFO - pause occurred,continue...
+2025-11-13 15:25:07,804 - INFO - click button at (508, 534),position:(True, (443, 508), (36, 180), (53, 130, 3))
+2025-11-13 15:26:11,527 - INFO - no pause occurred,wait 5s
+2025-11-13 15:26:38,320 - INFO - end occurred,next...
+2025-11-13 15:26:38,439 - INFO - click button at (406, 536),position:(True, (347, 517), (42, 190), (38, 119, 3))
+2025-11-13 15:35:01,771 - INFO - no pause occurred,wait 5s
+2025-11-13 15:36:06,930 - INFO - no pause occurred,wait 5s
+2025-11-13 15:37:11,749 - INFO - no pause occurred,wait 5s
+2025-11-13 15:38:16,844 - INFO - no pause occurred,wait 5s
+2025-11-13 15:39:21,587 - INFO - no pause occurred,wait 5s
+2025-11-13 15:40:26,295 - INFO - no pause occurred,wait 5s
