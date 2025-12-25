@@ -11,3 +11,7 @@ source /home/ubuntu/Desktop/myenv/bin/activate
 
 tmux new -s screen
 tmux attach -t screen
+
+git branch -M main
+git remote add origin https://github.com/HydrogenOxideLoveHydrogenPeroxide/autocourse.git
+git push -u origin main
